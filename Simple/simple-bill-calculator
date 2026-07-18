@@ -1,0 +1,15 @@
+# Week 2 Assignment: Simple Bill Calculator
+
+# Ask the user for the price of one item
+price = float(input("Enter the price of one item: "))
+
+# Ask the user for the quantity
+quantity = int(input("Enter the quantity you want: "))
+
+# Calculate the total cost
+total = price * quantity
+
+# Display the result using an f-string
+print("\n===== BILL SUMMARY =====")
+print(f"{quantity} item(s) at {price:.2f} each = {total:.2f}")
+print("Thank you for shopping with us!")
